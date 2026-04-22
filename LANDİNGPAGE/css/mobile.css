@@ -1,0 +1,14 @@
+#navbar {
+    flex-direction: column;
+    overflow: hidden;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    height: 100px;
+    align-items: center;
+}
+#Services .items{
+    flex-direction: column;
+}
+#Services .items .item{
+    width: 100%;
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            background-color: greenyellow;
+            width: 75%;
+            min-height: 600px;
+            display: flex;
+            flex-direction: row;
+            margin: 0 auto;
+            justify-content: flex-start;
+        }
+
+        .box1 {
+            /* order: 1; kendimiz sıralama verebiliriz       
+            SADECE flex grow 1 dersek bir kutu tamamını kapsar sadece flex 1 diyebilirsin*/
+            background-color: red;
+            flex-grow: 1;
+        }
+
+        .box2 {
+            /* order: 2; */
+            background-color: pink;
+            flex-grow: 2;
+            /* align-self: center; */
+        }
+
+        .box3 {
+            /* order: 3; */
+            background-color: peru;
+            flex-grow: 3;
+        }
+
+        .box {
+            text-align: center;
+            border: 1px solid black;
+            margin: 20px;
+            width: 200px;
+            height: 100px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box box1"></div>
+        <div class="box box2"></div>
+        <div class="box box3"></div>
+    </div>
+</body>
+
+</html>

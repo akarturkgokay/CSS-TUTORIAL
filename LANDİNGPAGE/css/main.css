@@ -1,0 +1,113 @@
+html {
+    font-family: "Open Sans", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+/* navbar */
+#navbar {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 0.75rem;
+    height: 80px;
+}
+
+#navbar ul {
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+}
+
+
+#navbar ul li a {
+    padding: 0.5rem;
+}
+
+#navbar ul li a:hover {
+    background: #336ea2;
+    border-radius: 10px;
+}
+
+/* Home */
+#Home {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    border-bottom: 1px solid grey;
+}
+
+#Home img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 100%;
+    margin-bottom: 1rem;
+}
+
+#Home .name h2 {
+    margin-bottom: 0.5rem;
+}
+
+#Home .name p {
+    opacity: 0.6;
+    font-style: italic;
+}
+
+/* about us */
+
+#about-us {
+    color: white;
+    padding: 2rem;
+}
+.about-container {
+    display: flex;
+    align-items: center;
+    padding-top: 1rem;
+    
+}
+.about-container .box {
+    border: 1px solid #062e51;
+    padding: 1.5rem;
+    border-radius: 20px;
+    opacity: 0.8;
+    font-style: italic;
+    
+}
+
+/* servisler */
+
+#Services {
+    color: white;
+    padding: 2rem;
+}
+
+#Services .items {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: white 1px solid;
+    padding-top: 1rem;
+}
+
+#Services .items .item {
+    width: 33%;
+    padding: 0.5rem;
+    text-align: center;
+}
+
+#Services .items .item:hover {
+    color: red;
+    opacity: 0.5;
+}

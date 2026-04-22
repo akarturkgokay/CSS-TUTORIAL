@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .background {
+            background-image: url(images/background-image.jpg);
+            background-size: cover;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            color: blanchedalmond;
+            align-items: center;
+            padding: 10rem;
+            text-align: center;
+        }
+
+        h1 {
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 7rem;
+            margin-bottom: 1rem;
+        }
+
+        p {
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 2.5rem;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 3rem;
+            }
+        }
+
+        @media (max-width: 500px) {
+            h1 {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="background">
+        <h1>Welcome To My Website</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Id, dolores?</p>
+    </div>
+</body>
+
+</html>
